@@ -1,0 +1,9 @@
+[Applications][org.gnome.Software]
+Seen=true
+
+[Applications][org.telegram.desktop]
+Seen=true
+
+[Notifications]
+PopupPosition=TopRight
+PopupTimeout=3000

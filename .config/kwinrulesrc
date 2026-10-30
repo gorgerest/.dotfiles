@@ -1,0 +1,17 @@
+[17cfe4b4-5830-4b1e-86df-e19144ccee39]
+Description=Application settings for org.kde.dolphin
+minsize=400,400
+minsizerule=2
+wmclass=dolphin org.kde.dolphin
+wmclasscomplete=true
+wmclassmatch=1
+
+[75bb916f-9a78-4fed-8553-589f01804a9a]
+decocolor=BreezeClassic
+decocolorrule=2
+desktops=81721e43-9562-4a68-b834-4ae0dfab62ae
+desktopsrule=3
+
+[General]
+count=1
+rules=17cfe4b4-5830-4b1e-86df-e19144ccee39

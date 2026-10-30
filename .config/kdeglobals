@@ -1,0 +1,149 @@
+[$Version]
+update_info=filepicker.upd:filepicker-remove-old-previews-entry
+
+[ColorEffects:Disabled]
+ChangeSelectionColor=
+Color=56,56,56
+ColorAmount=0
+ColorEffect=0
+ContrastAmount=0.65
+ContrastEffect=1
+Enable=
+IntensityAmount=0.1
+IntensityEffect=2
+
+[ColorEffects:Inactive]
+ChangeSelectionColor=false
+Color=112,111,110
+ColorAmount=0.025
+ColorEffect=2
+ContrastAmount=0.1
+ContrastEffect=2
+Enable=false
+IntensityAmount=0
+IntensityEffect=0
+
+[Colors:Button]
+BackgroundAlternate=65,103,172
+BackgroundNormal=31,31,31
+DecorationFocus=80,134,233
+DecorationHover=80,134,233
+ForegroundActive=80,134,233
+ForegroundInactive=189,195,199
+ForegroundLink=80,134,233
+ForegroundNegative=218,68,83
+ForegroundNeutral=246,116,0
+ForegroundNormal=247,247,247
+ForegroundPositive=255,162,0
+ForegroundVisited=132,67,101
+
+[Colors:Complementary]
+BackgroundAlternate=36,36,36
+BackgroundNormal=31,31,31
+DecorationFocus=80,134,233
+DecorationHover=80,134,233
+ForegroundActive=80,134,233
+ForegroundInactive=180,113,31
+ForegroundLink=80,134,233
+ForegroundNegative=218,68,83
+ForegroundNeutral=246,116,0
+ForegroundNormal=239,240,241
+ForegroundPositive=255,162,0
+ForegroundVisited=110,65,40
+
+[Colors:Selection]
+BackgroundAlternate=66,104,173
+BackgroundNormal=66,104,173
+DecorationFocus=80,134,233
+DecorationHover=80,134,233
+ForegroundActive=80,134,233
+ForegroundInactive=255,255,255
+ForegroundLink=52,98,176
+ForegroundNegative=200,62,76
+ForegroundNeutral=200,93,0
+ForegroundNormal=255,255,255
+ForegroundPositive=90,104,1
+ForegroundVisited=144,112,140
+
+[Colors:Tooltip]
+BackgroundAlternate=31,31,31
+BackgroundNormal=31,31,31
+DecorationFocus=80,134,233
+DecorationHover=80,134,233
+ForegroundActive=80,134,233
+ForegroundInactive=189,195,199
+ForegroundLink=80,134,233
+ForegroundNegative=218,68,83
+ForegroundNeutral=246,116,0
+ForegroundNormal=239,240,241
+ForegroundPositive=255,162,0
+ForegroundVisited=127,140,141
+
+[Colors:View]
+BackgroundAlternate=32,32,32
+BackgroundNormal=36,36,36
+DecorationFocus=80,134,233
+DecorationHover=80,134,233
+ForegroundActive=80,134,233
+ForegroundInactive=199,199,199
+ForegroundLink=193,205,244
+ForegroundNegative=218,68,83
+ForegroundNeutral=246,116,0
+ForegroundNormal=255,255,255
+ForegroundPositive=255,162,0
+ForegroundVisited=141,141,141
+
+[Colors:Window]
+BackgroundAlternate=42,42,42
+BackgroundNormal=31,31,31
+DecorationFocus=80,134,233
+DecorationHover=80,134,233
+ForegroundActive=80,134,233
+ForegroundInactive=189,195,199
+ForegroundLink=80,134,233
+ForegroundNegative=218,68,83
+ForegroundNeutral=246,116,0
+ForegroundNormal=255,255,255
+ForegroundPositive=255,162,0
+ForegroundVisited=110,65,40
+
+[General]
+AccentColor=80,134,233
+BrowserApplication=helium.desktop
+ColorSchemeHash=837b74b58587213108e17b6dbcd62c4b4982cb02
+LastUsedCustomAccentColor=80,134,233
+TerminalApplication=alacritty
+TerminalService=Alacritty.desktop
+
+[KDE]
+AnimationDurationFactor=0
+LookAndFeelPackage=org.kubuntudark.desktop
+contrast=4
+
+[KFileDialog Settings]
+Allow Expansion=false
+Automatically select filename extension=true
+Breadcrumb Navigation=true
+Decoration position=2
+Show Full Path=false
+Show Inline Previews=true
+Show Preview=false
+Show Speedbar=true
+Show hidden files=false
+Sort by=Name
+Sort directories first=true
+Sort hidden files last=false
+Sort reversed=false
+Speedbar Width=140
+View Style=Simple
+
+[KShortcutsDialog Settings]
+Dialog Size=600,979
+
+[WM]
+activeBackground=25,25,25
+activeBlend=255,255,255
+activeForeground=239,240,241
+inactiveBackground=25,25,25
+inactiveBlend=65,65,65
+inactiveForeground=131,131,131

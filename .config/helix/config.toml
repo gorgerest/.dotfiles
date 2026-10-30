@@ -1,0 +1,45 @@
+# theme = "adwaita-dark"
+# theme = "autumn_night"
+theme = "autumn"
+# theme = "fleet_dark"
+# theme = "gruvbox"
+
+
+[editor]
+# gutters = ["diff", "diagnostics", "line-numbers", "spacer"]
+# gutters = ["diagnostics", "line-numbers"]
+line-number = "relative"
+bufferline = "multiple"
+# bufferline = "always"
+rulers = [80]
+shell = ["fish", "-c"]
+cursorline = true
+
+[editor.soft-wrap]
+enable = true
+max-wrap = 5 # increase value to reduce forced mid-word wrapping
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.file-picker]
+hidden = false
+
+[keys.normal]
+"F5" = [":write",":sh tinymist compile %{buffer_name}"] # update pdf with typst
+"A-e" = ":forest-open"
+
+
+[keys.insert] # default shell motions in insert mode
+"C-a" = "insert_at_line_start"       
+"C-e" = ["normal_mode", "goto_line_end", "append_mode"]  # go to end line end
+"C-b" = "move_char_left"       
+"C-f" = "move_char_right"      
+"A-b" = "move_prev_word_start" 
+"A-f" = ["normal_mode" ,"move_next_word_start", "append_mode"] # go to next word
+"C-n" = "move_line_down"
+"C-p" = "move_line_up"         
+
+

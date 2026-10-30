@@ -1,0 +1,42 @@
+[language-server.emmet-ls]
+command = "emmet-ls"
+args = ["--stdio"]
+
+[[language]]
+name = "html"
+language-servers = ["html-ls", "emmet-ls"]
+formatter = { command = "prettier", args = ["--parser", "html"] }
+indent = { tab-width = 2, unit = " " }  # ПРОБЕЛЫ, не табы
+
+[[language]]
+name = "css"
+language-servers = ["css-ls", "emmet-ls"]
+formatter = { command = "prettier", args = ["--parser", "css"] }
+
+[[language]]
+name = "javascript"
+formatter = { command = "prettier", args = ["--parser", "babel"] }
+
+# [[language]]
+# name = "asm"
+# scope = "source.asm"
+# file-types = ["asm", "s", "S"]
+# indent = {tab-width = 4, unit = " "}
+# language-servers = ["asm-lsp"] 
+
+[[language]]
+name = "cpp"
+language-servers = ["clangd"]
+indent = {tab-width = 8, unit = "    "}
+
+[[language]]
+name = "c"
+language-servers = ["clangd"]
+indent = {tab-width = 4, unit = "    "}
+
+[language-server.tinymist]
+command = "tinymist"
+
+[[language]]
+name = "typst"
+language-servers = ["tinymist"]
