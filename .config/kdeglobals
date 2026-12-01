@@ -13,7 +13,7 @@ IntensityAmount=0.1
 IntensityEffect=2
 
 [ColorEffects:Inactive]
-ChangeSelectionColor=false
+ChangeSelectionColor=true
 Color=112,111,110
 ColorAmount=0.025
 ColorEffect=2
@@ -24,100 +24,133 @@ IntensityAmount=0
 IntensityEffect=0
 
 [Colors:Button]
-BackgroundAlternate=65,103,172
-BackgroundNormal=31,31,31
-DecorationFocus=80,134,233
-DecorationHover=80,134,233
-ForegroundActive=80,134,233
-ForegroundInactive=189,195,199
-ForegroundLink=80,134,233
+BackgroundAlternate=71,100,69
+BackgroundNormal=41,44,48
+DecorationFocus=85,125,78
+DecorationHover=85,125,78
+ForegroundActive=85,125,78
+ForegroundInactive=161,169,177
+ForegroundLink=148,218,136
 ForegroundNegative=218,68,83
 ForegroundNeutral=246,116,0
-ForegroundNormal=247,247,247
-ForegroundPositive=255,162,0
-ForegroundVisited=132,67,101
+ForegroundNormal=252,252,252
+ForegroundPositive=39,174,96
+ForegroundVisited=155,89,182
 
 [Colors:Complementary]
-BackgroundAlternate=36,36,36
-BackgroundNormal=31,31,31
-DecorationFocus=80,134,233
-DecorationHover=80,134,233
-ForegroundActive=80,134,233
-ForegroundInactive=180,113,31
-ForegroundLink=80,134,233
+BackgroundAlternate=30,87,116
+BackgroundNormal=32,35,38
+DecorationFocus=85,125,78
+DecorationHover=85,125,78
+ForegroundActive=85,125,78
+ForegroundInactive=161,169,177
+ForegroundLink=148,218,136
 ForegroundNegative=218,68,83
 ForegroundNeutral=246,116,0
-ForegroundNormal=239,240,241
-ForegroundPositive=255,162,0
-ForegroundVisited=110,65,40
+ForegroundNormal=252,252,252
+ForegroundPositive=39,174,96
+ForegroundVisited=155,89,182
+
+[Colors:Header]
+BackgroundAlternate=32,35,38
+BackgroundNormal=41,44,48
+DecorationFocus=85,125,78
+DecorationHover=85,125,78
+ForegroundActive=85,125,78
+ForegroundInactive=161,169,177
+ForegroundLink=148,218,136
+ForegroundNegative=218,68,83
+ForegroundNeutral=246,116,0
+ForegroundNormal=252,252,252
+ForegroundPositive=39,174,96
+ForegroundVisited=155,89,182
+
+[Colors:Header][Inactive]
+BackgroundAlternate=41,44,48
+BackgroundNormal=32,35,38
+DecorationFocus=61,174,233
+DecorationHover=61,174,233
+ForegroundActive=61,174,233
+ForegroundInactive=161,169,177
+ForegroundLink=29,153,243
+ForegroundNegative=218,68,83
+ForegroundNeutral=246,116,0
+ForegroundNormal=252,252,252
+ForegroundPositive=39,174,96
+ForegroundVisited=155,89,182
 
 [Colors:Selection]
-BackgroundAlternate=66,104,173
-BackgroundNormal=66,104,173
-DecorationFocus=80,134,233
-DecorationHover=80,134,233
-ForegroundActive=80,134,233
+BackgroundAlternate=65,94,61
+BackgroundNormal=65,94,61
+DecorationFocus=85,125,78
+DecorationHover=85,125,78
+ForegroundActive=85,125,78
 ForegroundInactive=255,255,255
-ForegroundLink=52,98,176
-ForegroundNegative=200,62,76
-ForegroundNeutral=200,93,0
+ForegroundLink=62,91,57
+ForegroundNegative=176,55,69
+ForegroundNeutral=198,92,0
 ForegroundNormal=255,255,255
-ForegroundPositive=90,104,1
-ForegroundVisited=144,112,140
+ForegroundPositive=23,104,57
+ForegroundVisited=155,89,182
 
 [Colors:Tooltip]
-BackgroundAlternate=31,31,31
-BackgroundNormal=31,31,31
-DecorationFocus=80,134,233
-DecorationHover=80,134,233
-ForegroundActive=80,134,233
-ForegroundInactive=189,195,199
-ForegroundLink=80,134,233
+BackgroundAlternate=32,35,38
+BackgroundNormal=41,44,48
+DecorationFocus=85,125,78
+DecorationHover=85,125,78
+ForegroundActive=85,125,78
+ForegroundInactive=161,169,177
+ForegroundLink=148,218,136
 ForegroundNegative=218,68,83
 ForegroundNeutral=246,116,0
-ForegroundNormal=239,240,241
-ForegroundPositive=255,162,0
-ForegroundVisited=127,140,141
+ForegroundNormal=252,252,252
+ForegroundPositive=39,174,96
+ForegroundVisited=155,89,182
 
 [Colors:View]
-BackgroundAlternate=32,32,32
-BackgroundNormal=36,36,36
-DecorationFocus=80,134,233
-DecorationHover=80,134,233
-ForegroundActive=80,134,233
-ForegroundInactive=199,199,199
-ForegroundLink=193,205,244
+BackgroundAlternate=29,31,34
+BackgroundNormal=20,22,24
+DecorationFocus=85,125,78
+DecorationHover=85,125,78
+ForegroundActive=85,125,78
+ForegroundInactive=161,169,177
+ForegroundLink=148,218,136
 ForegroundNegative=218,68,83
 ForegroundNeutral=246,116,0
-ForegroundNormal=255,255,255
-ForegroundPositive=255,162,0
-ForegroundVisited=141,141,141
+ForegroundNormal=252,252,252
+ForegroundPositive=39,174,96
+ForegroundVisited=155,89,182
 
 [Colors:Window]
-BackgroundAlternate=42,42,42
-BackgroundNormal=31,31,31
-DecorationFocus=80,134,233
-DecorationHover=80,134,233
-ForegroundActive=80,134,233
-ForegroundInactive=189,195,199
-ForegroundLink=80,134,233
+BackgroundAlternate=41,44,48
+BackgroundNormal=32,35,38
+DecorationFocus=85,125,78
+DecorationHover=85,125,78
+ForegroundActive=85,125,78
+ForegroundInactive=161,169,177
+ForegroundLink=148,218,136
 ForegroundNegative=218,68,83
 ForegroundNeutral=246,116,0
-ForegroundNormal=255,255,255
-ForegroundPositive=255,162,0
-ForegroundVisited=110,65,40
+ForegroundNormal=252,252,252
+ForegroundPositive=39,174,96
+ForegroundVisited=155,89,182
+
+[DirSelect Dialog]
+DirSelectDialog Size=868,503
+History Items[$e]=file:$HOME/Application
+Splitter State=\x00\x00\x00\xff\x00\x00\x00\x01\x00\x00\x00\x02\x00\x00\x00\x8c\x00\x00\x02\xa8\x00\xff\xff\xff\xff\x01\x00\x00\x00\x01\x00
 
 [General]
-AccentColor=80,134,233
+AccentColor=85,125,78
 BrowserApplication=helium.desktop
-ColorSchemeHash=837b74b58587213108e17b6dbcd62c4b4982cb02
-LastUsedCustomAccentColor=80,134,233
+ColorSchemeHash=7b61368c55eaab4075e7b1ae9501f3675b0f830f
+LastUsedCustomAccentColor=85,125,78
 TerminalApplication=alacritty
 TerminalService=Alacritty.desktop
 
 [KDE]
 AnimationDurationFactor=0
-LookAndFeelPackage=org.kubuntudark.desktop
+LookAndFeelPackage=org.kde.breezedark.desktop
 contrast=4
 
 [KFileDialog Settings]
@@ -125,6 +158,9 @@ Allow Expansion=false
 Automatically select filename extension=true
 Breadcrumb Navigation=true
 Decoration position=2
+LocationCombo Completionmode=5
+PathCombo Completionmode=5
+Show Bookmarks=false
 Show Full Path=false
 Show Inline Previews=true
 Show Preview=false
@@ -134,16 +170,16 @@ Sort by=Name
 Sort directories first=true
 Sort hidden files last=false
 Sort reversed=false
-Speedbar Width=140
+Speedbar Width=109
 View Style=Simple
 
 [KShortcutsDialog Settings]
 Dialog Size=600,979
 
 [WM]
-activeBackground=25,25,25
-activeBlend=255,255,255
-activeForeground=239,240,241
-inactiveBackground=25,25,25
-inactiveBlend=65,65,65
-inactiveForeground=131,131,131
+activeBackground=39,44,49
+activeBlend=252,252,252
+activeForeground=252,252,252
+inactiveBackground=32,36,40
+inactiveBlend=161,169,177
+inactiveForeground=161,169,177

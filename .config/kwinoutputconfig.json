@@ -2,29 +2,16 @@
     {
         "data": [
             {
-                "allowDdcCi": true,
                 "allowSdrSoftwareBrightness": false,
-                "autoBrightnessCurve": [
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
                 "autoRotation": "InTabletMode",
-                "automaticBrightness": false,
                 "brightness": 0.3,
                 "colorPowerTradeoff": "PreferEfficiency",
                 "colorProfileSource": "sRGB",
                 "connectorName": "eDP-1",
-                "detectedDdcCi": false,
                 "edidHash": "1cde1bca34a6d9432b9bee2f70a0eba8",
                 "edidIdentifier": "AUO 54428 0 20 2021 0",
-                "edrPolicy": "always",
                 "highDynamicRange": false,
                 "iccProfilePath": "",
-                "maxBitsPerColor": 0,
                 "mode": {
                     "height": 1200,
                     "refreshRate": 60010,
@@ -32,36 +19,22 @@
                 },
                 "overscan": 0,
                 "rgbRange": "Automatic",
-                "scale": 1.15,
+                "scale": 1.1,
                 "sdrBrightness": 200,
                 "sdrGamutWideness": 0,
-                "sharpness": 0,
                 "transform": "Normal",
-                "uuid": "1251a197-a979-4bee-8300-58e6a7cdcc45",
                 "vrrPolicy": "Never",
                 "wideColorGamut": false
             },
             {
-                "allowDdcCi": true,
                 "allowSdrSoftwareBrightness": true,
-                "autoBrightnessCurve": [
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
                 "autoRotation": "InTabletMode",
-                "automaticBrightness": false,
-                "brightness": 0.85,
-                "colorPowerTradeoff": "PreferAccuracy",
-                "colorProfileSource": "EDID",
+                "brightness": 1,
+                "colorPowerTradeoff": "PreferEfficiency",
+                "colorProfileSource": "sRGB",
                 "connectorName": "HDMI-A-1",
-                "detectedDdcCi": false,
                 "edidHash": "018b1b97f11347c31d3b0e75e97018ba",
                 "edidIdentifier": "SAM 2917 809578836 50 2014 0",
-                "edrPolicy": "always",
                 "highDynamicRange": false,
                 "iccProfilePath": "",
                 "mode": {
@@ -74,72 +47,19 @@
                 "scale": 1,
                 "sdrBrightness": 200,
                 "sdrGamutWideness": 0,
-                "sharpness": 0,
                 "transform": "Normal",
-                "uuid": "a68a0798-e3eb-4027-91e6-cdf650e5a2ea",
                 "vrrPolicy": "Never",
                 "wideColorGamut": false
             },
             {
-                "allowDdcCi": true,
                 "allowSdrSoftwareBrightness": true,
-                "autoBrightnessCurve": [
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
                 "autoRotation": "InTabletMode",
-                "automaticBrightness": false,
                 "brightness": 1,
                 "colorPowerTradeoff": "PreferEfficiency",
                 "colorProfileSource": "sRGB",
                 "connectorName": "HDMI-A-1",
-                "detectedDdcCi": false,
-                "edidHash": "7f9ee99281e8f1cb764d7c2b01eed9ee",
-                "edidIdentifier": "CTV 48 1 10 2015 0",
-                "edrPolicy": "always",
-                "highDynamicRange": false,
-                "iccProfilePath": "",
-                "mode": {
-                    "height": 1080,
-                    "refreshRate": 60000,
-                    "width": 1920
-                },
-                "overscan": 0,
-                "rgbRange": "Automatic",
-                "scale": 1,
-                "sdrBrightness": 200,
-                "sdrGamutWideness": 0,
-                "sharpness": 0,
-                "transform": "Normal",
-                "uuid": "1ce9e29c-8807-4e4e-a3fb-31f56f9a43cf",
-                "vrrPolicy": "Never",
-                "wideColorGamut": false
-            },
-            {
-                "allowDdcCi": true,
-                "allowSdrSoftwareBrightness": true,
-                "autoBrightnessCurve": [
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                "autoRotation": "InTabletMode",
-                "automaticBrightness": false,
-                "brightness": 1,
-                "colorPowerTradeoff": "PreferEfficiency",
-                "colorProfileSource": "sRGB",
-                "connectorName": "HDMI-A-1",
-                "detectedDdcCi": false,
                 "edidHash": "a179e9decace53a116aad5832f4ca543",
                 "edidIdentifier": "PHL 0 16843009 48 2007 0",
-                "edrPolicy": "always",
                 "highDynamicRange": false,
                 "iccProfilePath": "",
                 "mode": {
@@ -152,9 +72,7 @@
                 "scale": 1,
                 "sdrBrightness": 200,
                 "sdrGamutWideness": 0,
-                "sharpness": 0,
                 "transform": "Normal",
-                "uuid": "ab3c7e80-fffc-4ff0-9fab-904624b96f37",
                 "vrrPolicy": "Never",
                 "wideColorGamut": false
             }
@@ -173,8 +91,7 @@
                             "x": 0,
                             "y": 0
                         },
-                        "priority": 1,
-                        "replicationSource": ""
+                        "priority": 0
                     }
                 ]
             },
@@ -188,8 +105,7 @@
                             "x": 0,
                             "y": 0
                         },
-                        "priority": 1,
-                        "replicationSource": ""
+                        "priority": 0
                     }
                 ]
             },
@@ -203,148 +119,16 @@
                             "x": 0,
                             "y": 0
                         },
-                        "priority": 1,
-                        "replicationSource": ""
+                        "priority": 0
                     },
                     {
                         "enabled": true,
                         "outputIndex": 1,
                         "position": {
-                            "x": 1670,
+                            "x": 1746,
                             "y": 0
                         },
-                        "priority": 1,
-                        "replicationSource": ""
-                    }
-                ]
-            },
-            {
-                "lidClosed": true,
-                "outputs": [
-                    {
-                        "enabled": false,
-                        "outputIndex": 0,
-                        "position": {
-                            "x": 0,
-                            "y": 274
-                        },
-                        "priority": 1,
-                        "replicationSource": ""
-                    },
-                    {
-                        "enabled": true,
-                        "outputIndex": 1,
-                        "position": {
-                            "x": 0,
-                            "y": 0
-                        },
-                        "priority": 1,
-                        "replicationSource": ""
-                    }
-                ]
-            },
-            {
-                "lidClosed": false,
-                "outputs": [
-                    {
-                        "enabled": true,
-                        "outputIndex": 0,
-                        "position": {
-                            "x": 0,
-                            "y": 0
-                        },
-                        "priority": 1,
-                        "replicationSource": ""
-                    },
-                    {
-                        "enabled": true,
-                        "outputIndex": 2,
-                        "position": {
-                            "x": 1920,
-                            "y": 0
-                        },
-                        "priority": 2,
-                        "replicationSource": ""
-                    }
-                ]
-            },
-            {
-                "lidClosed": true,
-                "outputs": [
-                    {
-                        "enabled": true,
-                        "outputIndex": 0,
-                        "position": {
-                            "x": 0,
-                            "y": 0
-                        },
-                        "priority": 1,
-                        "replicationSource": ""
-                    },
-                    {
-                        "enabled": true,
-                        "outputIndex": 2,
-                        "position": {
-                            "x": 1920,
-                            "y": 0
-                        },
-                        "priority": 2,
-                        "replicationSource": ""
-                    }
-                ]
-            },
-            {
-                "lidClosed": false,
-                "outputs": [
-                    {
-                        "enabled": true,
-                        "outputIndex": 1,
-                        "position": {
-                            "x": 0,
-                            "y": 0
-                        },
-                        "priority": 0,
-                        "replicationSource": ""
-                    }
-                ]
-            },
-            {
-                "lidClosed": true,
-                "outputs": [
-                    {
-                        "enabled": true,
-                        "outputIndex": 1,
-                        "position": {
-                            "x": 0,
-                            "y": 0
-                        },
-                        "priority": 1,
-                        "replicationSource": ""
-                    }
-                ]
-            },
-            {
-                "lidClosed": false,
-                "outputs": [
-                    {
-                        "enabled": true,
-                        "outputIndex": 0,
-                        "position": {
-                            "x": 0,
-                            "y": 0
-                        },
-                        "priority": 1,
-                        "replicationSource": ""
-                    },
-                    {
-                        "enabled": true,
-                        "outputIndex": 3,
-                        "position": {
-                            "x": 1670,
-                            "y": 0
-                        },
-                        "priority": 2,
-                        "replicationSource": ""
+                        "priority": 1
                     }
                 ]
             },
@@ -358,18 +142,62 @@
                             "x": 0,
                             "y": 0
                         },
-                        "priority": 1,
-                        "replicationSource": ""
+                        "priority": -1
                     },
                     {
                         "enabled": true,
-                        "outputIndex": 3,
+                        "outputIndex": 1,
                         "position": {
                             "x": 0,
                             "y": 0
                         },
-                        "priority": 1,
-                        "replicationSource": ""
+                        "priority": 0
+                    }
+                ]
+            },
+            {
+                "lidClosed": true,
+                "outputs": [
+                    {
+                        "enabled": false,
+                        "outputIndex": 0,
+                        "position": {
+                            "x": 0,
+                            "y": 0
+                        },
+                        "priority": -1
+                    },
+                    {
+                        "enabled": true,
+                        "outputIndex": 2,
+                        "position": {
+                            "x": 0,
+                            "y": 0
+                        },
+                        "priority": 0
+                    }
+                ]
+            },
+            {
+                "lidClosed": false,
+                "outputs": [
+                    {
+                        "enabled": true,
+                        "outputIndex": 0,
+                        "position": {
+                            "x": 0,
+                            "y": 0
+                        },
+                        "priority": 0
+                    },
+                    {
+                        "enabled": true,
+                        "outputIndex": 2,
+                        "position": {
+                            "x": 1746,
+                            "y": 0
+                        },
+                        "priority": 1
                     }
                 ]
             }

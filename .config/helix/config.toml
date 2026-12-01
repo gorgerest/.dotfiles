@@ -29,7 +29,7 @@ hidden = false
 
 [keys.normal]
 "F5" = [":write",":sh tinymist compile %{buffer_name}"] # update pdf with typst
-"A-e" = ":forest-open"
+# "A-e" = ":forest-open"
 
 
 [keys.insert] # default shell motions in insert mode

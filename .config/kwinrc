@@ -1,10 +1,12 @@
+[Activities][LastVirtualDesktop]
+5958dc84-9002-4476-92ca-fa95b93d6045=81721e43-9562-4a68-b834-4ae0dfab62ae
+
 [Desktops]
 Id_1=0485f5ee-26f4-42ad-b827-6a8ce4983dde
 Id_2=81721e43-9562-4a68-b834-4ae0dfab62ae
-Id_3=f4db432e-93ac-4f03-866b-cee76074eedb
 Name_1=primary
 Name_2=secondary
-Number=3
+Number=2
 Rows=1
 
 [Effect-overview]
@@ -17,7 +19,11 @@ CommandTitlebarWheel=Change Opacity
 
 [NightColor]
 Active=true
+DayTemperature=4900
+LatitudeAuto=40.18
+LongitudeAuto=44.51
 Mode=DarkLight
+NightTemperature=4900
 
 [Plugins]
 dynamic_workspacesEnabled=true
@@ -36,22 +42,31 @@ gapsOuterTop=3
 presetWidths=33%, 50%, 100%
 
 [Script-krohnkite]
-binaryTreeLayoutOrder=0
-cascadeLayoutOrder=0
-columnsLayoutOrder=0
+binaryTreeLayoutEnabled=false
+binaryTreeLayoutOrder=1
+cascadeLayoutEnabled=false
+cascadeLayoutOrder=1
+columnsLayoutEnabled=false
+columnsLayoutOrder=1
 floatingLayoutOrder=3
 focusNormal=5
-quarterLayoutOrder=0
+quarterLayoutEnabled=false
+quarterLayoutOrder=12
 screenGapBetween=2
 screenGapBottom=2
 screenGapLeft=2
 screenGapRight=2
 screenGapTop=2
-spiralLayoutOrder=0
-spreadLayoutOrder=0
-stackedLayoutOrder=0
-stairLayoutOrder=0
-threeColumnLayoutOrder=0
+spiralLayoutEnabled=false
+spiralLayoutOrder=12
+spreadLayoutEnabled=false
+spreadLayoutOrder=1
+stackedLayoutEnabled=false
+stackedLayoutOrder=1
+stairLayoutEnabled=false
+stairLayoutOrder=1
+threeColumnLayoutEnabled=false
+threeColumnLayoutOrder=12
 tiledWindowsLayer=1
 
 [Script-polonium]
@@ -64,6 +79,9 @@ TileResizeAmount=100
 
 [TabBox]
 LayoutName=coverswitch
+
+[Tiling]
+padding=4
 
 [Tiling][00995440-c667-4db4-8dde-7f926a4d3a20][1251a197-a979-4bee-8300-58e6a7cdcc45]
 padding=4
@@ -1116,6 +1134,9 @@ tiles={"layoutDirection":"horizontal","tiles":[]}
 [Tiling][64292239-6cc2-4c05-af0f-4569298aae67][a68a0798-e3eb-4027-91e6-cdf650e5a2ea]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][646eeea8-c30b-5588-8b7c-375d5ad29cd4]
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][64aa7ddf-2405-48c8-8987-51f913f3cddc][1251a197-a979-4bee-8300-58e6a7cdcc45]
 padding=4
@@ -2469,6 +2490,9 @@ tiles={"layoutDirection":"horizontal","tiles":[]}
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][d9844292-6978-5943-bbcf-ebc40bb9c3a3]
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][da09caa4-044e-4e98-b990-2661e92e0d41][1251a197-a979-4bee-8300-58e6a7cdcc45]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
@@ -2552,6 +2576,9 @@ tiles={"layoutDirection":"horizontal","tiles":[]}
 [Tiling][e115a215-f63d-4638-b38d-22eaeec86de8][a68a0798-e3eb-4027-91e6-cdf650e5a2ea]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][e20be800-2eed-5a1e-bab3-b3f6eecc2d79]
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][e27f833f-c576-43f9-bbfa-bb5719f774d6][1251a197-a979-4bee-8300-58e6a7cdcc45]
 padding=4
@@ -2872,11 +2899,11 @@ ElectricBorders=1
 RollOverDesktops=true
 
 [Xwayland]
-Scale=1.15
+Scale=1
 
 [org.kde.kdecoration2]
 AlwaysShowExcludeFromCapture=true
-ButtonsOnLeft=N_SEH
+ButtonsOnLeft=N_SH
 ButtonsOnRight=IAX
-library=org.kde.breeze
-theme=Breeze
+library=org.kde.kwin.aurorae
+theme=__aurorae__svg__psion

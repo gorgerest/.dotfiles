@@ -1,8 +1,7 @@
-# [terminal.shell]
-# program = "zellij"
-# args = ["attach", "main"]
+[terminal.shell]
+program = "tmux"
+# args = ["a"]
 
-# Размер и положение окна (опционально)
 [window]
 padding = { x = 0, y = 0 }
 #   decorations = "None"
@@ -10,12 +9,8 @@ padding = { x = 0, y = 0 }
 
 # Настройки шрифта
 [font]
-size =  12.0  # Увеличенный размер текста (по умолчанию ~11-12)
+size =  12.0
 
 [colors.primary]
 background = '#131313'
-foreground = '#ffffff'  # Белый текст для контраста
-
-
-
-
+foreground = '#ffffff'

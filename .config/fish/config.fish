@@ -45,6 +45,7 @@ end
 alias ja "zellij attach"
 alias js "zellij -s"
 alias jam "zellij attach main"
+alias e "emacsclient -nw"
 
 # # node.js окружение
 # fnm env --esu-on-cd | source
@@ -56,3 +57,4 @@ set -gx PATH $PATH /home/gorgerest/.cargo/bin/
 # gf2 GDB Frontend
 set -gx PATH $PATH /home/gorgerest/Applications/gf
 set -gx PATH $PATH /home/gorgerest/Applications/helix
+set -gx PATH $PATH /home/gorgerest/.config/emacs/bin
